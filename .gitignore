@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+# 运行产物
+output/
+work/
+*.wav
+*.mp4
+*.mkv
+*.mov
+# 模型缓存
+.cache/
+
+# Claude Code 本地设置
+.claude/

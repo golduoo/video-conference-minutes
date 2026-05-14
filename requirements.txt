@@ -1,0 +1,21 @@
+# 长音视频会议纪要工具 —— 依赖
+# 转录
+faster-whisper>=1.0.3
+# VAD（静音过滤）
+silero-vad>=5.1
+torch>=2.2
+torchaudio>=2.2
+# 场景检测
+scenedetect[opencv]>=0.6.4
+# 摘要（DeepSeek 走 OpenAI 兼容接口）
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+# 音频处理
+soundfile>=0.12.1
+numpy>=1.24
+# 前端
+streamlit>=1.36
+# 配置
+python-dotenv>=1.0.1
